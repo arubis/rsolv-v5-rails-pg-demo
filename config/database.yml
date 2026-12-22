@@ -1,0 +1,14 @@
+default: &default
+  adapter: postgresql
+  encoding: unicode
+  host: postgres
+  username: postgres
+  pool: 5
+
+development:
+  <<: *default
+  database: rails_pg_demo_development
+
+test:
+  <<: *default
+  database: rails_pg_demo_test
